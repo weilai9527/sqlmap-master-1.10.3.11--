@@ -1,0 +1,53 @@
+output/
+__pycache__/
+*.py[cod]
+.sqlmap_history
+traffic.txt
+*~
+req*.txt
+.idea/
+.aider*
+
+# 汉化备份文件
+*.bak
+*.safe.bak
+*.runtime.bak
+*.help.bak
+*.original
+
+# 环境变量和敏感信息
+.env
+.secrets
+credentials.json
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE文件
+.vscode/
+*.swp
+*.swo
+
+# 编译文件
+*.pyc
+*.pyo
+*.pyd
+
+# 汉化工具生成的临时文件
+*_translated.py
+*_backup.py
+
+# 测试数据
+test_output/
+results/
